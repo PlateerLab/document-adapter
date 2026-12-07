@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any, Iterator
 
 from docx import Document
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from .base import (
     CellContent,
